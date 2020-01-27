@@ -87,3 +87,7 @@ gcc -m32 -o malloc malloc.
 ```
 
 What is the amount of memory allocated?
+
+### Challenge
+
+Find the flag by running the `black-hole/black-hole` executable.
