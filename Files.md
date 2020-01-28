@@ -26,9 +26,11 @@ access control, DAC, MAC, chmod, chown, POSIX ACL, capabilities
 
 privilege escalation, setuid, capabilities, sudo
 
+file contents, file size, truncation
+
 file limitations, /etc/security/limits.conf
 
-file system hierarchy, find, /dev/
+file system hierarchy, find, special device files (/dev/)
 
 file system interface, local filesystems, remote filesystems, virtual filesystems
 
