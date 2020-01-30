@@ -72,6 +72,14 @@ Detach from the `tmux` session. Create a new `tmux` session named `bitorrent`. C
 
 Detach from the `tmux` session named `bittorrent`. List all `tmux` sessions; attach and deattach to each of them.
 
+### Subshells
+
+Enter the `subshell/` directory and run the `list` and `exit` scripts. What's wrong? Why does it happen? How would you fix it?
+
+### Shell Versions
+
+Enter the `sh-bash/` folder and run the `avatar` script. What's wrong? Why does it happen?
+
 ### Fun Stuff
 
 Check the contents of the `batman` script. Then start the script and send the appropriate signals to the script to make it print the string `go ahead make my day`.
