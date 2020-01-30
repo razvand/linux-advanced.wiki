@@ -20,7 +20,21 @@ We look into shell internals, particularly Bash, including customization, shell 
 
 ## Demos
 
-TODO
+shell startup
+
+shell process creation, process execution from shell
+
+shell processing of command line arguments, variables, special characters, redirections
+
+foreground, background, terminal access
+
+process termination in shell, Ctrl+d (close shell) vs. terminal close
+
+daemonizing processes, persistent sessions
+
+variables, environment variables, inheritance
+
+subshells, shell scripting
 
 ## Tasks
 
@@ -44,6 +58,10 @@ Intall [grip]() using the command
 
 ### Signals, Detaching, Daemons
 
+Start the `sleep 100` process in background. Close the shell (using `exit` or `logout` or `Ctrl+d`). What happened to the `sleep 100` process? Investigate from another shell.
+
+Start the `sleep 100` process in background. Close the terminal emulator (using the GUI interface or `Shift+Ctrl+w`). What happened to the `sleep 100` process? Investigate from another shell.
+
 Install the `bittorrent` package. The package comes with a `bttrack` program (Bittorrent tracker). Use `nohup` and `disown` to start the `bttrack` as a dettached / background process.
 
 Run `tmux` and create three panes. In one pane run vim, in another one go to the `/etc/` folder and in another start an HTTP server using the command:
@@ -53,3 +71,7 @@ Run `tmux` and create three panes. In one pane run vim, in another one go to the
 Detach from the `tmux` session. Create a new `tmux` session named `bitorrent`. Create two panes, in one pane you start `bttrack`; in another you list all processes.
 
 Detach from the `tmux` session named `bittorrent`. List all `tmux` sessions; attach and deattach to each of them.
+
+### Fun Stuff
+
+Check the contents of the `batman` script. Then start the script and send the appropriate signals to the script to make it print the string `go ahead make my day`.
