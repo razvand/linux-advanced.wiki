@@ -373,6 +373,8 @@ Access the `07-scripting/` folder for tasks. Some are tutorial (already solved).
 
 Go through tasks orderly.
 
+<!---
+
 ### 01. Aliases
 
 Here we use aliases to optimize our shell actions.
@@ -397,6 +399,8 @@ alias go='xdg-open'
 What we did was simplify the `xdg-open` command to commands that are easier to type and easier to remember.
 
 **TODO**: Now use the `open` command or the `go` command (they are aliases) for the three actions above (of opening a file browser, a web browser and LibreOffice).
+
+--->
 
 ### 02. One liners
 
