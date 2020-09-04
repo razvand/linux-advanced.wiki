@@ -33,3 +33,5 @@ We use virtual machines [here](http://titan.cs.pub.ro/~razvan/training/linux/) a
 [Chapter 5: Network](https://github.com/razvand/linux-advanced/wiki/Network)
 
 [Chapter 6: Services](https://github.com/razvand/linux-advanced/wiki/Services)
+
+[Chapter 7: Scripting](https://github.com/razvand/linux-advanced/wiki/Scripting)
