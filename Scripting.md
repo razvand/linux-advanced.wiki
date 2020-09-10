@@ -16,6 +16,12 @@ This is where all support files are located.
 
 ## Demos and Concepts
 
+Enter the `00-basics/` subfolder in the repository. It contains the `students.csv` and `students.txt` files:
+
+.../linux-advanced/07-scripting$ cd 00-basics/
+.../linux-advanced/07-scripting/00-basics$ ls
+students.csv  students.txt
+
 ### Regular Expressions
 
 Regular expressions are used to search / select only certain parts in text files or text input. We say we do regular expression (regex) matching. Matching is usually done for each line of text. In a regulare expression, certain characters posses a special role, such as below:
