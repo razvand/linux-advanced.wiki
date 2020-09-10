@@ -18,9 +18,11 @@ This is where all support files are located.
 
 Enter the `00-basics/` subfolder in the repository. It contains the `students.csv` and `students.txt` files:
 
+```
 .../linux-advanced/07-scripting$ cd 00-basics/
 .../linux-advanced/07-scripting/00-basics$ ls
 students.csv  students.txt
+```
 
 ### Regular Expressions
 
