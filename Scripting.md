@@ -477,7 +477,7 @@ cp src/* .
 We want to rename all files with the `.c` extension to have the `uso_` prefix in the name. We use the one-liner below:
 
 ```
-for i in *.c; do mv "$i" uso_"$i".c; done
+for i in *.c; do mv "$i" uso_"$i"; done
 ```
 
 Files named `uso_....c` will be created.
@@ -485,7 +485,7 @@ Files named `uso_....c` will be created.
 Now remove the newly created files and copy them again from the `src/` folder:
 ```
 rm *.c
-cp src/*.c
+cp src/*.c .
 ```
 
 **TODO**: Create a one-liner that renames all files with the `.c` extension and adds the `_uso` suffix to the name. So the `ptr.c` file becomes `ptr_uso.c`.
