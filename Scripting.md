@@ -249,7 +249,11 @@ $ uniq students.csv | wc -l
 
 A shell script is a text file storing command and shell specific constructs. A shell script typically starts with the shebang construct (`#!/bin/bash`) that points to the script interpreter; in our case the interpreter is the Bash shell. If no interpreter is specified, the default shell (set in `/etc/passwd` for the current user) will be used.
 
-A one liner can be added literally in a script. We can break multiple lines using the backslash (`\`) character, used as a continuation character:
+A one liner can be added literally in a script. We can break multiple lines using the backslash (`\`) character, used as a continuation character.
+
+The script below is an expansion of a one liner. The script creates an archive of all filesystem contents and it's useful when you want to back up the entire system.
+
+**DO NOT create and run the script below. It's just to show you how a script looks like.**
 
 ```
 #!/bin/bash
