@@ -503,8 +503,10 @@ ps -ef | grep thales | tr -s ' ' | cut -d ' ' -f 2
 We can get the same result by using dedicated commands and their optiosn, without chaining commands and using `|` (the *pipe* operator):
 ```
 pwgen -y 16 1
-ps -u student -o pid --no-header
+ps -u <TODO_user> -o pid --no-header
 ```
+
+**Replace `<TODO_user>` with the name of the current user.**
 
 **Generally, where there is the case, it is preferred we use a command with options instead of chaining commands with `|` (the *pipe* operator).**
 
