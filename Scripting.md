@@ -356,7 +356,12 @@ done < students.csv
 
 #### for Loop
 
-Shells use the `for` command for loops and walking lists. A common use case is walking a list of files and process each file. For example, if we want to back up all files in a folder passed as argument, we use:
+Shells use the `for` command for loops and walking lists. A common use case is walking a list of files and process each file. For example, if we want to back up all files in a folder passed as argument, we use the script below.
+
+**DO NOT create and run the script below. It's just to show you how a script looks like.**
+
+**If you really want to run it, please make sure you pass it a folder as an argument.**
+
 ```
 #!/bin/bash
 
@@ -369,7 +374,8 @@ do
 done
 ```
 
-We can also iterated on the output of a command:
+We can also iterated on the output of a command as in the script below. You can create and run this script to test it:
+ 
 ```
 #!/bin/bash
 
